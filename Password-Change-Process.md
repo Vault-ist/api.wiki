@@ -11,7 +11,7 @@ This process serves several key purposes:
 
 ### Step 1: Request for Password Change
 
-The user  sends a password change request using the [PUT /v2/mobile/password/change](https://vault-bxou.readme.io/reference/change-password) endpoint. 
+The user  sends a password change request using the [PUT /v2/mobile/password/change](https://github.com/crypterium-com/api-vault/blob/fb95996cb6f4961b7218819c0429eb1ec637aadb/Account%20Password%20Operations/change-password.md) endpoint. 
 
 The request body includes data such as the current password (**currentPassword**) and the new password (**newPassword**).
 
