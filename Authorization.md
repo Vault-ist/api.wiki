@@ -2,7 +2,7 @@ This process typically involves the transmission of credentials, such as a phone
 
 > 💡 **SignIn Process**
 
-1. The client initiates the sign-in process by sending a request with user credentials to the SignIn [POST /oauth/token](https://vault-bxou.readme.io/reference/signin) endpoint.
+1. The client initiates the sign-in process by sending a request with user credentials to the SignIn [POST /oauth/token](https://github.com/crypterium-com/api-vault/blob/main/Authorization/signin.md) endpoint.
 
 2. The server, upon receiving the request, verifies the provided credentials. In the case of successful authentication, the server generates two types of tokens:
 
