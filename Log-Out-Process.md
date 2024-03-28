@@ -1,8 +1,8 @@
-The [LogOut](https://vault-bxou.readme.io/reference/signout) method provides a mechanism for securely terminating a user session and invalidating temporary tokens issued during authentication. This process is crucial to prevent potential misuse and ensure the security of active user sessions.
+The [LogOut](https://github.com/crypterium-com/api-vault/blob/main/Authorization/signout.md) method provides a mechanism for securely terminating a user session and invalidating temporary tokens issued during authentication. This process is crucial to prevent potential misuse and ensure the security of active user sessions.
 
 > 💡 **Log Out Process**
 
-1. The client initiates a request directed to the **SignOut** [POST /signout](https://vault-bxou.readme.io/reference/signout) endpoint. Automatically, the necessary tokens are provided:
+1. The client initiates a request directed to the **SignOut** [POST /signout](https://github.com/crypterium-com/api-vault/blob/main/Authorization/signout.md) endpoint. Automatically, the necessary tokens are provided:
 
    - `access_token`: This token serves as a key for the client to gain access to secured resources.
 
@@ -14,6 +14,6 @@ The [LogOut](https://vault-bxou.readme.io/reference/signout) method provides a m
 
 This mechanism ensures meticulous control over active sessions, mitigates against unauthorized access post-logout, and guarantees the secure termination of user sessions within the system.
 
-To continue using the system, the client needs to perform [reauthorization](https://vault-bxou.readme.io/reference/signin).
+To continue using the system, the client needs to perform [reauthorization](https://github.com/crypterium-com/api-vault/blob/main/Authorization/signin.md).
 
 ![](https://files.readme.io/0dcc41c-logo.png)
