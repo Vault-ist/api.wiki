@@ -1,9 +1,9 @@
 The verification of the digital signature and fingerprint will occur in two new headers, `x-signature` and `x-fingerprint` respectively.
 This process is specifically relevant for endpoints associated with authentication and registration, which do not necessitate an access token. These endpoints include:
 
-- Create account [POST /v2/mobile/signup](https://vault-bxou.readme.io/reference/create-account)
-- Resend Code [POST /v2/mobile/phone/verify/resend](https://vault-bxou.readme.io/reference/resend-code)
-- Resend password [POST /v2/mobile/password/reset](https://vault-bxou.readme.io/reference/resend-password)
+- Create account [POST /v2/mobile/signup](https://github.com/crypterium-com/api-vault/blob/main/Signup/create-account.md)
+- Resend Code [POST /v2/mobile/phone/verify/resend](https://github.com/crypterium-com/api-vault/blob/main/Signup/resend-code.md)
+- Resend password [POST /v2/mobile/password/reset](https://github.com/crypterium-com/api-vault/blob/main/Account%20Password%20Operations/resend-password.md)
 
 <h2>X-signature</h2>
 
