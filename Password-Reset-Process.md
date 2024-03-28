@@ -2,7 +2,7 @@ Password reset is designed to enhance the security of user accounts by providing
 
 ### Step 1: Initiation of Password Change
 
-The user sends a request to [POST /v2/mobile/password/reset](https://vault-bxou.readme.io/reference/resend-password).
+The user sends a request to [POST /v2/mobile/password/reset](https://github.com/crypterium-com/api-vault/blob/main/Account%20Password%20Operations/resend-password.md).
 
 Request headers include identification data: X-Merchant-ID, X-Fingerprint, X-Signature and the request body contains information about the mobile phone number.
 
@@ -11,15 +11,15 @@ Request headers include identification data: X-Merchant-ID, X-Fingerprint, X-Sig
 ### Step 2: Receipt of SMS Confirmation Code
 
 The system generates a confirmation code and sends an code to the specified phone number.  
-For confirmation, the user enters the code via the [POST /v2/mobile/password/reset/confirm/code](https://vault-bxou.readme.io/reference/reset-confirm-code) endpoint.
+For confirmation, the user enters the code via the [POST /v2/mobile/password/reset/confirm/code](https://github.com/crypterium-com/api-vault/blob/main/Account%20Password%20Operations/reset-confirm-code.md) endpoint.
 
-If the initial confirmation code for the phone number was not received or has expired, the user can request a new code using the request to [POST /v2/mobile/password/reset](https://vault-bxou.readme.io/reference/resend-password).
+If the initial confirmation code for the phone number was not received or has expired, the user can request a new code using the request to [POST /v2/mobile/password/reset](https://github.com/crypterium-com/api-vault/blob/main/Account%20Password%20Operations/resend-password.md).
 
 ![](https://files.readme.io/3af44d7-image.png)
 
 ### Step 3: Input of Confirmation Code and New Password
 
-If the SMS confirmation code is valid, the user is prompted to enter and confirm the new password [POST v2/mobile/password/reset/confirm](https://vault-bxou.readme.io/reference/set-new-password).
+If the SMS confirmation code is valid, the user is prompted to enter and confirm the new password [POST v2/mobile/password/reset/confirm](https://github.com/crypterium-com/api-vault/blob/main/Account%20Password%20Operations/set-new-password.md).
 
 > 📘 #### 💡The password must meet three conditions
 > 
