@@ -63,7 +63,8 @@ Indeed, the registration process encompasses the creation of an account based on
 This step entails adding personal information to your profile, which is necessary to obtain `KYC_0`. 
 
 
-![image](https://github.com/Vault-ist/api/assets/106646917/5b3f9ae5-2bfe-4634-aecb-31dbee912980)
+
+![3](https://github.com/Vault-ist/api/assets/106646917/09051f65-4aef-45f4-8aeb-1ba17cac2214)
 
 
 
