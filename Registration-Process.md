@@ -58,4 +58,18 @@ The endpoint [POST /v2/mobile/email/verify/resend](https://vault-bxou.readme.io/
 
 Indeed, the registration process encompasses the creation of an account based on a phone number, the confirmation of that number, and the addition as well as the confirmation of an email address. All these steps are geared towards ensuring security and verifying the user's identity throughout the process.  
 
+### Step 6: Enter Personal Details
+
+This step entails adding personal information to your profile, which is necessary to obtain `KYC_0`. 
+
+
+![image](https://github.com/Vault-ist/api/assets/106646917/5b3f9ae5-2bfe-4634-aecb-31dbee912980)
+
+
+
+The [PATCH /v2/customer/profile](https://github.com/Vault-ist/api/blob/main/Profile/update-customer-profile.md) is used to send a request and update information in your profile.
+
+The response with status code `204 No Content` indicates that the request was successful, and there's no additional content to return.
+
+
 <img src="https://files.readme.io/0dcc41c-logo.png" alt="Логотип" style="float: right; margin-left: 30px;">
