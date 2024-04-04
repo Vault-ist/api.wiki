@@ -10,7 +10,7 @@ It is essential to select the `White Label` section.
 
 ## Step 2: The process of registering a new customer
 
-After user authentication, to further utilize the sandbox, it is necessary to obtain the access_token.
+Before commencing work, it is necessary to obtain the `access_token` in order to further utilize the sandbox.
 
 To do this, open the `Sign up` section. 
 
@@ -25,8 +25,11 @@ Select **POST /v2/mobile/signup** and click `Try it out`.
 > - [x] **X-Merchant-ID**: Use the X-Merchant-ID provided to you by your account manager.
 > - [x] **X-Version**: 1.2  
 >   **Request body**:
-> - [x] **phone**: This is your existing phone number if it's already registered in the system, or a new phone number you want to use.
-> - [x] **password**: This is your existing password if you already have an account, or a new password you want to set for your account.
+> - [x] **phone**: This is your existing phone number if it's already registered in the system, or a new phone number you want to use. (e.g. "+447871234567")
+> - [x] **password**: This is your existing password if you already have an account, or a new password you want to set for your account. (e.g. "1234Qwerty")
+
+![image](https://github.com/Vault-ist/api/assets/106646917/b193d71a-9352-4f76-b3cf-6edde0711279)
+
 
 ## Step 3: Phone number confirmation
 
@@ -53,10 +56,16 @@ Upon completing the request, an response with a status of 200 will be received, 
 
 ## Step 4: Entering the access_token
 
-Copy the obtained access_token and return to the **Available authorization** window.  
+Copy the obtained access_token and and press the `Authorize` button.
+
+![image](https://github.com/Vault-ist/api/assets/106646917/1da55591-49bb-41a0-8a2c-6a223651bb2f)
+
+
+You will see the `Available authorization` window.
+
 In the `Value` field, paste the copied **access_token** and click the `Authorize` button.
 
-![](https://files.readme.io/eb93b61-image.png)
+![image](https://github.com/Vault-ist/api/assets/106646917/b9e7c8df-6afc-4476-a990-c08cf32d4c25)
 
 
 ## Step 5: Using the sandbox
